@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Квиз: стоимость подписчика в Telegram Ads</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.24.0/dist/tabler-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#quiz-form">Перейти к форме</a>
+
+<main class="page">
+<section class="quiz" aria-labelledby="qtitle">
+  <div class="quiz__grid">
+
+    <!-- ───── ЛЕВАЯ КОЛОНКА — форма ───── -->
+    <div class="quiz__main panel">
+
+      <span class="quiz__badge">
+        <i class="ti ti-calculator" aria-hidden="true"></i>
+        Бесплатный расчёт за 1 минуту
+      </span>
+
+      <h1 class="quiz__title" id="qtitle">
+        Узнайте стоимость подписчика<br>
+        и необходимый <em>бюджет</em> под ваши цели
+      </h1>
+
+      <p class="quiz__desc">
+        Пройдите короткий тест — наши алгоритмы рассчитают ёмкость рынка
+        и примерные затраты на продвижение в Telegram Ads.
+      </p>
+
+      <form class="quiz-form" id="quiz-form" novalidate>
+
+        <!-- Шаг 1 -->
+        <fieldset>
+          <legend class="step__legend">
+            <span class="step__num" aria-hidden="true">1</span>
+            Какая у вас ниша / направление бизнеса?
+          </legend>
+          <div class="step__opts">
+            <label class="opt"><input type="radio" name="niche" value="infobiz"><span class="opt__dot"></span><span class="opt__text">Инфобизнес / Онлайн-школы</span></label>
+            <label class="opt"><input type="radio" name="niche" value="services"><span class="opt__dot"></span><span class="opt__text">Услуги (B2B / B2C)</span></label>
+            <label class="opt"><input type="radio" name="niche" value="realty"><span class="opt__dot"></span><span class="opt__text">Недвижимость</span></label>
+            <label class="opt"><input type="radio" name="niche" value="ecom"><span class="opt__dot"></span><span class="opt__text">Интернет-магазин / Товарка</span></label>
+            <label class="opt"><input type="radio" name="niche" value="other"><span class="opt__dot"></span><span class="opt__text">Другое</span></label>
+          </div>
+        </fieldset>
+
+        <!-- Шаг 2 -->
+        <fieldset>
+          <legend class="step__legend">
+            <span class="step__num" aria-hidden="true">2</span>
+            Какая главная цель рекламной кампании?
+          </legend>
+          <div class="step__opts">
+            <label class="opt"><input type="radio" name="goal" value="subs"><span class="opt__dot"></span><span class="opt__text">Привести подписчиков</span></label>
+            <label class="opt"><input type="radio" name="goal" value="leads"><span class="opt__dot"></span><span class="opt__text">Получить заявки</span></label>
+            <label class="opt"><input type="radio" name="goal" value="regs"><span class="opt__dot"></span><span class="opt__text">Набрать регистрации</span></label>
+          </div>
+        </fieldset>
+
+        <!-- Шаг 3 -->
+        <fieldset>
+          <legend class="step__legend">
+            <span class="step__num" aria-hidden="true">3</span>
+            Какой рекламный бюджет готовы выделить?
+          </legend>
+          <div class="step__opts">
+            <label class="opt"><input type="radio" name="budget" value="30k"><span class="opt__dot"></span><span class="opt__text">До 30 000 руб.</span></label>
+            <label class="opt"><input type="radio" name="budget" value="100k"><span class="opt__dot"></span><span class="opt__text">От 30 000 до 100 000 руб.</span></label>
+            <label class="opt"><input type="radio" name="budget" value="100k+"><span class="opt__dot"></span><span class="opt__text">Более 100 000 руб.</span></label>
+          </div>
+        </fieldset>
+
+        <!-- Контакт -->
+        <div class="field">
+          <label class="field__label" for="contact">
+            <i class="ti ti-brand-telegram" aria-hidden="true"></i>
+            Ваш Telegram или телефон
+          </label>
+          <input
+            class="field__input"
+            id="contact" name="contact"
+            type="text" inputmode="text" autocomplete="on"
+            placeholder="@username или +7 999 000-00-00"
+            aria-describedby="contact-err"
+          >
+          <span class="field__err" id="contact-err" role="alert" aria-live="polite"></span>
+        </div>
+
+        <button class="quiz-btn" type="submit">
+          <i class="ti ti-send" aria-hidden="true"></i>
+          <span>Получить расчёт стоимости подписчика</span>
+        </button>
+
+        <p class="quiz__privacy">
+          <i class="ti ti-lock" aria-hidden="true"></i>
+          Данные в безопасности. Без спама.
+        </p>
+
+      </form>
+    </div><!-- /.quiz__main -->
+
+    <!-- ───── ПРАВАЯ КОЛОНКА — кейсы ───── -->
+    <aside class="quiz__side" aria-label="Кейсы клиентов">
+      <div class="cases panel">
+
+        <div class="cases__head">
+          <div class="cases__eyebrow">Кейсы клиентов</div>
+          <div class="cases__title">Реальные результаты по нишам</div>
+        </div>
+
+        <div class="cases__overflow">
+          <div class="cases__track" id="cases-track">
+
+            <!-- Кейс 1 — Инфобизнес -->
+            <article class="ccase" aria-label="Кейс: Инфобизнес">
+              <div class="ccase__top">
+                <span class="chip">Инфобизнес</span>
+                <span class="ccase__roi">ROI ×3.8</span>
+              </div>
+              <div class="ccase__stats">
+                <div class="stat"><span class="stat__val">18 ₽</span><span class="stat__key">CPF</span></div>
+                <div class="stat"><span class="stat__val">4 200</span><span class="stat__key">подписчиков / мес.</span></div>
+                <div class="stat"><span class="stat__val">1.2M</span><span class="stat__key">охват показов</span></div>
+              </div>
+              <p class="ccase__desc">Онлайн-школа по Python. Бюджет 75 000 руб/мес. Воронка → бесплатный мини-курс → продажа.</p>
+            </article>
+
+            <!-- Кейс 2 — B2B -->
+            <article class="ccase" aria-label="Кейс: B2B услуги">
+              <div class="ccase__top">
+                <span class="chip">B2B</span>
+                <span class="ccase__roi">ROI ×5.1</span>
+              </div>
+              <div class="ccase__stats">
+                <div class="stat"><span class="stat__val">54 ₽</span><span class="stat__key">CPL</span></div>
+                <div class="stat"><span class="stat__val">1 100</span><span class="stat__key">лидов за 2 мес.</span></div>
+                <div class="stat"><span class="stat__val">8%</span><span class="stat__key">конверсия в сделку</span></div>
+              </div>
+              <p class="ccase__desc">CRM-интегратор. Бюджет 60 000 руб/мес. Средний чек сделки — 300 000 руб.</p>
+            </article>
+
+            <!-- Кейс 3 — Недвижимость -->
+            <article class="ccase" aria-label="Кейс: Недвижимость">
+              <div class="ccase__top">
+                <span class="chip">Недвижимость</span>
+                <span class="ccase__roi">ROI ×7.2</span>
+              </div>
+              <div class="ccase__stats">
+                <div class="stat"><span class="stat__val">82 ₽</span><span class="stat__key">CPL</span></div>
+                <div class="stat"><span class="stat__val">640</span><span class="stat__key">заявок / мес.</span></div>
+                <div class="stat"><span class="stat__val">800K</span><span class="stat__key">уник. охват</span></div>
+              </div>
+              <p class="ccase__desc">Новостройки Московского региона. Бюджет 52 000 руб/мес. Таргет по геоинтересам.</p>
+            </article>
+
+            <!-- Кейс 4 — E-commerce -->
+            <article class="ccase" aria-label="Кейс: E-commerce">
+              <div class="ccase__top">
+                <span class="chip">E-commerce</span>
+                <span class="ccase__roi">ROI ×4.4</span>
+              </div>
+              <div class="ccase__stats">
+                <div class="stat"><span class="stat__val">11 ₽</span><span class="stat__key">CPF</span></div>
+                <div class="stat"><span class="stat__val">9 300</span><span class="stat__key">подписчиков за 6 нед.</span></div>
+                <div class="stat"><span class="stat__val">100K</span><span class="stat__key">бюджет / мес.</span></div>
+              </div>
+              <p class="ccase__desc">Уход за кожей. Telegram-канал с нуля → email-воронка → повторные продажи.</p>
+            </article>
+
+            <!-- Кейс 5 — Web3 -->
+            <article class="ccase" aria-label="Кейс: Web3">
+              <div class="ccase__top">
+                <span class="chip">Web3</span>
+                <span class="ccase__roi">ROI ×2.9</span>
+              </div>
+              <div class="ccase__stats">
+                <div class="stat"><span class="stat__val">29 ₽</span><span class="stat__key">CPF</span></div>
+                <div class="stat"><span class="stat__val">3 800</span><span class="stat__key">участников комьюнити</span></div>
+                <div class="stat"><span class="stat__val">110K</span><span class="stat__key">бюджет / мес.</span></div>
+              </div>
+              <p class="ccase__desc">Крипто-проект. Таргет на инвесторов и крипто-аудиторию РФ/СНГ.</p>
+            </article>
+
+          </div><!-- /.cases__track -->
+        </div><!-- /.cases__overflow -->
+
+        <div class="cases__footer">
+          <div class="cases__dots" role="tablist" aria-label="Навигация по кейсам" id="cases-dots"></div>
+          <span class="cases__counter" id="cases-counter" aria-live="polite">1 / 5</span>
+          <div class="cases__nav">
+            <button class="cases__arrow" id="cases-prev" type="button" aria-label="Предыдущий кейс" disabled>
+              <i class="ti ti-chevron-left" aria-hidden="true"></i>
+            </button>
+            <button class="cases__arrow" id="cases-next" type="button" aria-label="Следующий кейс">
+              <i class="ti ti-chevron-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+      </div><!-- /.cases -->
+    </aside>
+
+  </div><!-- /.quiz__grid -->
+</section>
+</main>
+
+<script src="script.js" defer></script>
+</body>
+</html>
